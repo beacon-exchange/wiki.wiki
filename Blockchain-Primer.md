@@ -1,6 +1,6 @@
 ## What is a blockchain?  
 
-A blockchain is a shared database/ledger.  Each blockchain has a different protocol (set of instructions) for writing information to the database/ledger.  
+A blockchain is a shared database/ledger.  Each blockchain has a different protocol (set of instructions) for writing information to the database/ledger.  These usually involve some sort of consensus mechanism -- a method for determining which information gets included in the database and which information does not.
 
 ## What are the advantages of blockchain?  
 
@@ -9,6 +9,8 @@ Most databases are centralized.  It can be prone to outages if failovers are not
 Blockchain is decentralized.  There is no data loss when nodes (computers in the system) go offline.  Nodes that come back online can simply request anything it missed from a peer node on the same blockchain to catch up.  
 
 Blockchains often work with information generated from centralized databases.  These are generally referred to as “off-chain” functions.  Deciding what data to process off-chain and what data to process on-chain is the sort of optimization that a blockchain-knowledgeable architect should examine carefully.  This usually involves thoroughly understanding what functionality needs to be optimized for speed and what functionality needs to be optimized for accuracy.  For example, an easy way to tell if a cryptocurrency exchange is at least partially centralized is if there are gaps in its historical data.  
+
+_(debating: go into trustlessness and permissionlessness or not?)_
 
 ## What is cryptocurrency?  
 
@@ -30,4 +32,4 @@ The typical cryptocurrency ICO is actually an ERC20 token offering (purportedly 
 
 Cryptocurrency wallets allow you to see how much cryptocurrency and crypto tokens you have.  Some wallets are only hooked up to one or select blockchains, so they would only be able to show you how much cryptocurrency you have in that or those blockchains, respectively.  This is similar to bank statements and their online access portals where you can only see account balances and transactions for the accounts that you have with that bank.  If you subscribe to a service that aggregates the information from your various banks’ online access portals for you (e.g. Mint.com), then you can go to one place to view all of that.  
 
-On the other side, wallets can be hooked up to one or more addresses.  Addresses are like bank accounts - each blockchain has a different set of addresses from which they assign accounts.  (To be continued ... discussion re: hot & cold storage)
+On the other side, wallets can be hooked up to one or more addresses.  Addresses are like bank accounts - each blockchain has a different set of addresses from which they assign accounts.  _(To be continued ... discussion re: hot & cold storage)_
