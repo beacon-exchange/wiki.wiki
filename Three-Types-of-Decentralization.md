@@ -1,6 +1,6 @@
-The term decentralized can have a very gray definition. This term suffers from being received as prescriptive when it's rather descriptive. Since it is a common desire in the cryptocurrency space to take advantage of the marketing value behind the word "decentralized" and turn a profit at the same time, most implementations are both centralized and decentralized at the same time (i.e. "hybrid"). A simplified way of thinking about it would be along a spectrum.  
+The term "decentralized" can have a very gray definition. This term suffers from being received as prescriptive (i.e. if someone claims it's decentralized, someone else might assume this refers to the entire system) when it's rather descriptive. Put in another way, "decentralized" is often pitted against "centralized" in such a way that it appears Boolean in whole as opposed to parts. Since it is a common desire in the cryptocurrency space to take advantage of the marketing value behind the word "decentralized" and turn a substantial profit at the same time, most implementations are both centralized and decentralized at the same time (i.e. "hybrid"). A simplified way of thinking about it would be along a spectrum.  
 
-> <-------< more centralized Hybrid <-------> more Decentralized Hybrid >------->    
+> <-------< more centralized hybrid <-------> more decentralized hybrid >------->    
 
 The article (below) breaks it down further into three dimensions of (de)centralization:  
 * Architectural  
