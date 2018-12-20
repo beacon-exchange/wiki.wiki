@@ -3,6 +3,21 @@ Here we have gathered some of the most frequently asked questions.
 <details><br>
   <summary>
     <strong>
+      Are you an exchange operator?
+    </strong>
+  </summary>
+  <blockquote>
+    No. The Beacon Exchange Protocol provides a means for trades
+    (of digital assets) to be conducted online without the use of
+    an exchange operator because there is no need for an operator
+    to host a matching engine or list currencies (currency pairs)
+    when participants are able to list and match themselves.
+  </blockquote>
+</details><br>
+
+<details><br>
+  <summary>
+    <strong>
       Why another decentralized exchange?
     </strong>
   </summary>
@@ -16,21 +31,6 @@ Here we have gathered some of the most frequently asked questions.
     the Beacon Exchange Protocol provides a means for participants to discover
     orders, negotiate with each other, and reach agreements that may be enforced
     on-chain.
-  </blockquote>
-</details><br>
-
-<details><br>
-  <summary>
-    <strong>
-      Are you an exchange operator?
-    </strong>
-  </summary>
-  <blockquote>
-    No. The Beacon Exchange Protocol provides a means for trades
-    (of digital assets) to be conducted online without the use of
-    an exchange operator because there is no need for an operator
-    to host a matching engine or list currencies (currency pairs)
-    when participants are able to list and match themselves.
   </blockquote>
 </details><br>
 
