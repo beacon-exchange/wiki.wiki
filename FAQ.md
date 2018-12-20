@@ -3,14 +3,34 @@ Here we have gathered some of the most frequently asked questions.
 <details><br>
   <summary>
     <strong>
+      Why another decentralized exchange?
+    </strong>
+  </summary>
+  <blockquote>
+    Most decentralized exchanges run orders through a centralized off-chain
+    matching engine. Of the remaining decentralized exchanges, the matching
+    logic is entirely on-chain. Both architectures leave orders vulnerable
+    to front-running.
+    <br><br>
+    Instead of matching orders for marketplace participants,
+    the Beacon Exchange Protocol provides a means for participants to discover
+    orders, negotiate with each other, and reach agreements that may be enforced
+    on-chain.
+  </blockquote>
+</details><br>
+
+<details><br>
+  <summary>
+    <strong>
       Are you an exchange operator?
     </strong>
   </summary>
   <blockquote>
-    No. The Beacon Exchange Protocol posits that trades (of digital assets)
-    can be conducted online without the use of an exchange operator because
-    there is no need for an operator to host a matching engine or list
-    currencies (currency pairs) when traders are able to list and match themselves.
+    No. The Beacon Exchange Protocol provides a means for trades
+    (of digital assets) to be conducted online without the use of
+    an exchange operator because there is no need for an operator
+    to host a matching engine or list currencies (currency pairs)
+    when participants are able to list and match themselves.
   </blockquote>
 </details><br>
 
@@ -118,9 +138,9 @@ Here we have gathered some of the most frequently asked questions.
     We're not. If we structured Beacon Exchange in a way that allows us
     (or someone else) to set up a toll booth and collect fees, it wouldn't
     be very decentralized. That's just how we feel.
-    <br>
+    <br><br>
     If paid services were to be offered, they would be separate and opt-in.
-    <br>
+    <br><br>
     This is why we are asking for support from the community in the form
     of donations as we focus on acquiring non-dilutive funding.
   </blockquote>
