@@ -90,7 +90,9 @@ Here we have gathered some of the most frequently asked questions.
     reference implementation. We are currently adding the features that we
     would need to the <a href="https://vyper.readthedocs.io/en/latest/">
     Vyper</a> smart contract language before we can use Vyper to program
-    the Beacon Smart Contract. (This answer last updated on 2018-12-06.)
+    the Beacon Smart Contract. In the meantime, we have moved forward with
+    implementing the first version of the smart contract in Solidity.
+    (This answer last updated on 2018-12-28.)
   </blockquote>
 </details><br>
 
@@ -123,7 +125,6 @@ Here we have gathered some of the most frequently asked questions.
       <li>We're NOT trying to solve every blockchain or cryptocurrency related problem.</li>
       <li>We're NOT trying to make Beacon Exchange faster than a centralized exchange.</li>
       <li>We're NOT trying to improve the speed of the underlying ("parent") blockchain(s).</li>
-      <li></li>
     </ul>
   </blockquote>
 </details><br>
