@@ -125,6 +125,7 @@ Here we have gathered some of the most frequently asked questions.
       <li>We're NOT trying to solve every blockchain or cryptocurrency related problem.</li>
       <li>We're NOT trying to make Beacon Exchange faster than a centralized exchange.</li>
       <li>We're NOT trying to improve the speed of the underlying ("parent") blockchain(s).</li>
+      <li>We're NOT trying to attract participants who feel they would be better served by a centralized, hybrid, or completely on-chain exchange mechanism</li>
     </ul>
   </blockquote>
 </details><br>
