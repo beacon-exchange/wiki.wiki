@@ -92,7 +92,8 @@ Here we have gathered some of the most frequently asked questions.
     Vyper</a> smart contract language before we can use Vyper to program
     the Beacon Smart Contract. In the meantime, we have moved forward with
     implementing the first version of the smart contract in Solidity.
-    (This answer last updated on 2018-12-28.)
+    We have also begun work on the web application/UI.
+    (This answer last updated on 2019-02-12.)
   </blockquote>
 </details><br>
 
