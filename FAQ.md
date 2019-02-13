@@ -111,7 +111,8 @@ Here we have gathered some of the most frequently asked questions.
     ecosystem for centralized systems that offer faster or more convenient services.
     However, we believe these service providers should attract and earn your business
     by providing great service, not retain your business because you have no truly
-    decentralized alternative(s).
+    decentralized alternative(s). This should lower the baseline cost of doing business
+    within the ecosystem.
   </blockquote>
 </details><br>
 
