@@ -10,7 +10,8 @@ Please check out what we have so far!
 * [Opportunities](https://github.com/beacon-exchange/wiki/wiki/Opportunities) (for liquidity takers and providers)  
 * [Modules](https://github.com/beacon-exchange/wiki/wiki/Modules) (our mental map of potential avenues for the system)  
 * [Blockchain Primer - for potential users](https://github.com/beacon-exchange/wiki/wiki/Blockchain-Primer) (pared down for non-technical folks)  
-* [Blockchain Primer - from an economics paper](https://github.com/beacon-exchange/wiki/wiki/Stability-and-Forks) (a more thorough overview and math for people who like math)  
+* [Blockchain Primer - from an economics paper](https://github.com/beacon-exchange/wiki/wiki/Stability-and-Forks) (a more thorough overview and math for people who like math)
+* [Crypto Asset Exchange Primer - from a research division](https://www.circle.com/marketing/pdfs/research/circle-research-decentralized-exchanges.pdf) (a nice breakdown of the spectrum of decentralized digital asset exchanges in the first five pages) 
 
 Many of the sections are incomplete and noted throughout.  
 (All will get done eventually!)  
