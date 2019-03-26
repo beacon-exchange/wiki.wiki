@@ -37,6 +37,17 @@ Here we have gathered some of the most frequently asked questions.
 <details><br>
   <summary>
     <strong>
+      Why is front-running a problem?
+    </strong>
+  </summary>
+  <blockquote>
+    At minimum, front-running increases implicit costs without providing additional value to market participants in return. If you'd like to read more about the research, you can get a glimpse of it [here](https://github.com/beacon-exchange/wiki/wiki/More-on-...-Front-Running).
+  </blockquote>
+</details><br>
+
+<details><br>
+  <summary>
+    <strong>
       Isn't the centralized exchange my fiduciary?
     </strong>
   </summary>
