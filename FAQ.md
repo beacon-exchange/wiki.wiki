@@ -41,7 +41,7 @@ Here we have gathered some of the most frequently asked questions.
     </strong>
   </summary>
   <blockquote>
-    At minimum, front-running increases implicit costs without providing additional value to market participants in return. If you'd like to read more about the research, you can get a glimpse of it [here](https://github.com/beacon-exchange/wiki/wiki/More-on-...-Front-Running).
+    At minimum, front-running increases implicit costs without providing additional value to market participants in return. If you'd like to read more about the research, you can get a glimpse of it <a href"https://github.com/beacon-exchange/wiki/wiki/More-on-...-Front-Running">here</a>).
   </blockquote>
 </details><br>
 
